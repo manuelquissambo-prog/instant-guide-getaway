@@ -94,7 +94,7 @@ function Index() {
 
       <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-          <span className="font-display text-lg font-bold text-primary">Wedding <span className="italic text-gold">on a</span> Budget</span>
+          <Link to="/" aria-label="Wedding on a Budget — início" className="font-display text-lg font-bold text-primary">Wedding <span className="italic text-gold">on a</span> Budget</Link>
           <a href="#pricing" className="rounded-full border border-gold px-4 py-2 text-sm font-bold text-primary transition hover:bg-blush">Get the Guide</a>
         </div>
       </header>
